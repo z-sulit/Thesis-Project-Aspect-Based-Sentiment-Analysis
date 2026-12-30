@@ -1,0 +1,6 @@
+Comparison,Model_A_Only (b),Model_B_Only (c),Chi_Square,p_value,Significant_0.05
+XLM-R Ensemble (With Aug) vs. XLM-R Ensemble (Without Aug),37,15,9.3077,2.2819e-03,Yes
+XLM-R Ensemble (With Aug) vs. VADER,80,23,31.5437,1.9500e-08,Yes
+XLM-R Ensemble (With Aug) vs. SVM (With Aug),54,14,23.5294,1.2302e-06,Yes
+XLM-R Ensemble (Without Aug) vs. VADER,77,42,10.2941,1.3345e-03,Yes
+XLM-R Ensemble (Without Aug) vs. SVM (Without Aug),57,27,10.7143,1.0631e-03,Yes
