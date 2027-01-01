@@ -13,3 +13,6 @@ xlmr_absa_final/
 
 # Ignored scripts
 p7_8_code_only.py
+
+# Dataset
+Dataset/
