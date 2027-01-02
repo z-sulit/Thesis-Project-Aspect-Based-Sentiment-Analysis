@@ -1,0 +1,401 @@
+﻿place_name,TargetAspect,sentence,sentiment,encoded_label,pred_weighted_s42,pred_unweighted_s42,pred_weighted_s43,pred_unweighted_s43,pred_weighted_s44,pred_unweighted_s44,pred_weighted_s45,pred_unweighted_s45,pred_weighted_s46,pred_unweighted_s46
+Lara Mia Café & Bistro,Customer Service,OK_hand  Most staff are amazing and accommodating.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Paramount Coffee - Twin Palms,Product Quality,server was very accommodating Quality coffee  sparkles,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Fourth Street Cafe,Facilities and Amenities,CR was clean and a great experience here!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+The Matcha Tokyo - Azuela High Street,Ambiance and Atmosphere,Very cozy vibe.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Haron's Cafe,Product Quality,"My daughters bestfriend is the niece of the owner of this place and I'm a friend of both of my daughters bestfriends parents I have came here 2 times to eat, mainly because I live abroad I have came here with my wife's side of the family once once with just my wife and 3 of my wonderful daughters everytime I was there I was greeted by the owner and the food is amazing there my broth and sister in-law and there children are regulars there, sometimes their grandchildren go ther when there in town, all I have to say it's a great place to eat if you had a long day, to catch up with friends or just because it's nice",POSITIVE,0,1,0,0,0,0,0,0,0,0,0
+Cafe Demitasse,Product Quality,Just complements ypur coffee.,POSITIVE,0,2,2,0,2,2,2,2,2,0,2
+The Crazy Bite Co. Sky Cafe,Product Quality,"They have accommodating staff, the food is cheap and good.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks - Matina IT Park,Facilities and Amenities,snowflake  cold_face  snowman  • No WIFI • Outlets at the sofas only~ Follow me on IG for more: fork_and_knife  @njtayone @njoyurfoodie,NEGATIVE,2,2,0,0,2,2,0,1,0,2,2
+The Coffee Bar at GMall of Davao,Product Quality,"Good vibe, great taste",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks,Customer Service,Cozy place and efficient staff.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks - SM City Davao,Product Quality,Love the place and drinks.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Coffeecat,Product Quality,Coffee Cat is one of my most fave coffee shops in Davao.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Cafe Basilico,Product Quality,Food needs to be piping hot when served for a better experience.,NEGATIVE,2,1,2,2,2,0,2,1,2,2,2
+JAS Caffeinated,Facilities and Amenities,Wifi connection was readily available.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Barok Cafe and Resto,Customer Service,"hundred_points  Super warm staff, cozy + spacious ambiance, and budget-friendly meals that taste amazing.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks,Ambiance and Atmosphere,The atmosphere here is good—comfortable enough to sit for a while without feeling rushed.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+"The Coffee Bar, Gaisano Mall of Toril",Customer Service,"The staff are very accommodating, and the food is delicious",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Mille Matcha - DGT,Product Quality,Tack this on to your list of matcha places when you find yourself in the South.,POSITIVE,0,1,0,1,2,2,2,1,2,1,2
+Seattle's Best Coffee,Customer Service,"for a store of this size, service time is too slow.",NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Coffee at Yellow Hauz,Product Quality,Cheap food and drink items.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Juice Cubi Roxas Avenue,Product Quality,"Aside from the a diverse and easy to understand menu of drinks and fresh and flavorful side dishes, the staff are also polite, well groomed and professional.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+8me sweet cakes and coffe shop,Product Quality,The best and sikwate with puto maya Nice place Nice their service,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Lara Mia Café & Bistro,Product Quality,"Food is ok, they already have ice cream and coffee.. nice place",NEUTRAL,1,0,0,0,0,0,0,0,0,0,0
+Green Coffee - Ecoland,Product Quality,"Love the matcha in cheese and salt, but most of the drinks are too sweet, thats why i request for no syrup/sugar or half when ordering.",NEUTRAL,1,2,2,1,2,2,2,2,2,2,2
+Evermore Cafe Davao,Customer Service,Very friendly service.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Cafè Ficus,Ambiance and Atmosphere,Sikwate was familiar and just a diversion to my usual coffee run….A quiet morning was how it went.,POSITIVE,0,0,0,1,2,0,2,1,0,0,0
+Cafe Gervacios - Pastry and Coffee in Davao City,Facilities and Amenities,"All the staff are polite and accommodating.. ambience is nice, there is enough space for a good chat.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+KOFI GRAM-BAJADA,Facilities and Amenities,"It's chill to be inside the cafe, it doesn't seem like a cafe outside but the size of the space which is very ok to me, it seems like a hidden place that it isn't grinning_face_with_sweat .",POSITIVE,0,2,2,1,2,2,2,2,2,2,2
+Coffeecat,Product Quality,Its one of the nicest coffee shop in town.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Cafe Demitasse,Product Quality,Food tastes great and affordable aswell.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Cafe Demitasse,Price and Value,"Coffee is affordable, the place is spacious.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+The Burp Co. (Commissary Cafe),Product Quality,Food was great.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Seattle's Best Coffee,Product Quality,"Sometimes, all you need is a quiet corner, a good cup of coffee, and a little break from the noise .",POSITIVE,0,0,0,1,0,0,0,1,0,0,0
+JH Garden Cafe and Restaurant Matina,Ambiance and Atmosphere,Nice place and ambiance.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Knto Cinco - Puan Branch,Customer Service,No service charge.,POSITIVE,0,2,2,2,2,2,2,2,2,2,2
+One Corner Coffee Lifestyle and Beyond,Product Quality,One of my favorite coffee shops in the city!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Glasshouse Coffee,Product Quality,Enjoyed the cappuccino and carrot walnut cake before running to do errands.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Purge Coffee Roaster,Product Quality,"drooling_face  My officemate had a Spanish Latte and was seriously impressed—her exact words: ""Oh wow, they really know how to make good quality coffee.""",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Cafe Gervacios - Pastry and Coffee in Davao City,Customer Service,"All the staff are polite and accommodating.. ambience is nice, there is enough space for a good chat.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Cafe Tavera,Product Quality,The food is good.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+AtCurbside,Customer Service,It's a micro cafe but there's nothing tiny about this place when it comes to coffee and their service!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+T'Brews Cafe,Product Quality,Both drinks were surprisingly not sweet which was actually just divine.,POSITIVE,0,1,0,0,0,0,0,0,0,0,0
+Café de Vivré,Product Quality,This tiny coffee-first café exudes homey vibes.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+BRGR Alley Café,Product Quality,"As an American who loves the Philippines so much and am glad to call it my home now, the one thing I do (or did) miss was that delicious American burger taste.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Dunkin’ Drive Thru,Product Quality,A good stop to have a good coffee and Donuts.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+"10,000 Reasons Cafe",Ambiance and Atmosphere,"This place is a really good spot for studying, especially for students who need a quiet and comfortable environment to focus on their schoolwork.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+The Crazy Bite Co. Sky Cafe,Customer Service,Please retrain your crew.,NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+"The Coffee Bar, Gaisano Mall of Toril",Customer Service,Queued for 45 mins at the cashier and there was only one customer before me plus more than 30 mins before my coffee was served.,NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+WKND 1970,Ambiance and Atmosphere,Chill outdoor coffee shop  hot_beverage  hot_beverage,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+One Corner Coffee Lifestyle and Beyond,Ambiance and Atmosphere,The ambiance was also great.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Whisk Davao Matcha,Product Quality,Will definitely be coming back— highly recommend the butterfly pea matcha,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+BRGR Alley Café,Product Quality,Their burger taste amazing as well as their service.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Glasshouse Coffee,Price and Value,ang mahal lang talaga ng drinks & they're not really that mindblowing.,NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Seattle's Best Coffee,Product Quality,Lami kaayo!,POSITIVE,0,2,2,2,2,2,2,2,2,2,2
+Daleachious Cafe - Buhangin Branch,Product Quality,Decent coffee.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+The Coffee Bar at GMall of Davao,Customer Service,friendly staff and comfy environment with nice musics.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Nook Sip,Price and Value,affordable and nice vibes!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Evermore Cafe Davao,Product Quality,Highly recommended place for good food and ambience!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Green Bread - Matina,Product Quality,Settled on ₱179 12oz Hot Malunggay latte.,NEUTRAL,1,2,2,2,2,2,2,2,2,2,2
+MANU Coffee,Product Quality,"Their coffee and matcha were good, and they offer oat milk as a substitute.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Inherent Coffee,Product Quality,-feb 2026 The coffee and the food was great.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks,Customer Service,"The store is clean and well-maintained, and the staff's attention to detail ensures a pleasant visit every time.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Glasshouse Coffee,Product Quality,Serves good coffee and their cookies were good.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Mori & Mill,Product Quality,"again, i really can't speak for the other things in their menu, particularly the coffee and pastries but my lunch was a bit disappointing because it was pricey for the size and the quality.",NEGATIVE,2,2,2,1,2,2,2,2,2,2,2
+The Limestone Brew,Product Quality,"A great place to enjoy a quiet coffee, breakfast lunch or dinner.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Kafih - Davao,Facilities and Amenities,Went here to study and chill with my gf and the place did not disappoint.,POSITIVE,0,0,0,0,0,1,0,1,0,1,0
+The Coffee Bar at GMall of Davao,Customer Service,The service and food are good.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+BRGR Alley Café,Price and Value,Worth the price tou pay for and so much more.,POSITIVE,0,2,2,2,2,2,2,2,2,2,2
+The Coffee Bar at GMall of Davao,Product Quality,"Everything is good from the food, service, prices etc",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+REVEL by Confex,Product Quality,"REVEL by Confex is a cozy, café-style coffee shop tucked inside DBP Village along Don Julian Rodriguez Avenue in Talomo, Davao City.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+BRGR Alley Café,Customer Service,I already shared my thoughts with the staff.,NEUTRAL,1,2,2,1,2,2,2,2,2,2,2
+Annipie,Customer Service,Good food...if you're craving for cinnamon buns this would be the perfect place...nice ambiance and great staff...,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+The Crazy Bite Co. Sky Cafe,Product Quality,"Just go to jollibee, you'll get better and tastier food.",NEGATIVE,2,0,0,0,0,0,0,0,0,0,0
+Evermore Cafe Davao,Product Quality,"Tried their matcha, I did not even taste the matcha and was overpowered by sweetness and milk.",NEGATIVE,2,1,2,0,0,2,2,1,0,2,0
+Wood and Coffee Davao,Product Quality,"Then when they served you the food was cold, I thought the meal was too hot because we had been waiting for more than an hour.",NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Coffee By The Way,Product Quality,Used to be my favorite coffee place- not anymore.,NEGATIVE,2,1,2,1,0,0,2,1,0,1,2
+Fiend Coffee Club,Product Quality,"The food is okay, the problem is the service is too slow and the staff is not approachable  face_holding_back_tears",NEUTRAL,1,2,2,2,2,2,2,2,2,2,2
+Coffee Hub,Product Quality,This coffee tastes so bad!,NEGATIVE,2,1,2,1,2,2,2,1,2,2,2
+Cafe Julieta,Customer Service,"The manager was so accommodating giving me more information that I needed about the consummables and if how much would be the staycation, entrance and if letting the kids swim the pool...",POSITIVE,0,2,0,1,2,0,0,2,2,2,0
+The Crazy Bite Co. Sky Cafe,Price and Value,"nice ambiance, i love the energy of their crews, affordable and delicious foods.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Seattle's Best Coffee,Product Quality,"Waited two hours (ordered at 8:54pm, got my drinks at 10:37!!!)",NEGATIVE,2,2,2,1,2,2,2,2,2,2,2
+"KAOS CAFE - 24 Hours, Jacinto St.",Product Quality,"The specialty coffee and refreshments were clearly made with care, and you can really taste the difference.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Don Macchiatos Coffee,Price and Value,It's fast and taste good worth the price,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Matcha Ureshi Bar,Customer Service,The staff are friendly and welcoming.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Annipie - SM Lanang,Ambiance and Atmosphere,I only took a quick to-go coffee from this shop but ambiance inside seems appealing and clean.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Cafe Julieta,Product Quality,We had their..  fork_and_knife_with_plate  asian stir fried noodles  fork_and_knife_with_plate  catfish crablet mango salad *my ultimate fave  face_savoring_food   fork_and_knife_with_plate  house salad  fork_and_knife_with_plate  ceasar salad  fork_and_knife_with_plate  baby back ribs with asian bbq sauce  fork_and_knife_with_plate  fish and chips *served cream dorry and fries with mayo dip  fork_and_knife_with_plate  honey soy chicken  face_savoring_food   fork_and_knife_with_plate  beef salpicao All I can say is their food is great.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Good One Cafe and Yogurt,Store Operations and Accessibility,it was a cute cafe with limited seating but they are still under renovation and I think their main area isn't open yet.,POSITIVE,0,2,2,1,2,2,2,2,2,2,2
+The Beehive Cafe Davao,Ambiance and Atmosphere,"this is an honest review from me i really like the service, the staff were very accommodating but the food took too long to be served and the ambiance of the cafe was simple and quite, but but the food that we ordered was not good.",POSITIVE,0,0,0,0,0,0,0,0,0,2,0
+Coffeefolks Cafe,Product Quality,"Small, clean and homey coffee shop.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks,Ambiance and Atmosphere,This quiet part of the city is also a strategic location.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Brew Lane Café,Ambiance and Atmosphere,The best time to visit is around 7 PM when the vibe is at its coziest—though it can get a bit crowded.,NEUTRAL,1,0,0,0,0,0,0,0,0,0,0
+Hid'n Coffee,Product Quality,"If you're in Davao, you've got to check out Hid'n Coffee!",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Matcha Bar - Marfori,Price and Value,Your space might be small but you're not cheap.,NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+MYLK Cafe,Product Quality,The matcha is delicious.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Dunkin' - Bago Aplaya,Product Quality,"They have a drive-thru to buy their donuts for ""pasalubong,"" food while traveling, or food for picnic.",POSITIVE,0,2,2,2,2,2,2,2,2,2,2
+Purge Coffee Roaster,Product Quality,Yummy sweet Matcha.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Better Beans Co. - Coffee Roaster (New Location),Product Quality,Highly recommended for anyone looking for great coffee and excellent service.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks - Abreeza Mall,Customer Service,The staff spoke to me in English after hearing I speak Tagalog to d guard on duty.,POSITIVE,0,2,2,2,2,2,2,2,2,2,2
+Cafe Julieta,Customer Service,"Good luck sir, I'm still waiting., willing to accommodate exactly the budget requested, big thumbs up to the staff., You won't be disappointed with the food and you will definitely be back., thank you very much",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Green Coffee - Diversion,Product Quality,Coffee is average.,NEUTRAL,1,1,2,1,2,2,2,2,2,2,2
+"KAOS CAFE - 24 Hours, Jacinto St.",Product Quality,"-Food is decent but nothing's special and the amount wasn't that much, foods availability were limited, almost half of the meals were unavailable - Service is poor, they were late to inform the food i have ordered were unavailable, promised the food would take 10-15 minutes but its more than 30 min before i receive the food - aesthetic was decent but its too loud that i wouldn't consider this as a cafe Would never return",NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Coffee Maybe Davao,Price and Value,I hope they change the price or make the serving worth the price..it seems like they've skimped on it.,NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Starbucks,Price and Value,Coffee is great... A bit pricy nga lang...,NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Starbucks - SM City Davao,Customer Service,Good service,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+olo. Coffee And Concepts,Ambiance and Atmosphere,"Great coffee, amazing staff and ambiance —a nice place to slow down.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Black Scoop Cafe Matina,Product Quality,Great place to hang out for coffee,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Daleachious Cafe - Lanang Branch,Ambiance and Atmosphere,noisy staff,NEGATIVE,2,0,0,0,0,0,0,0,0,0,0
+Starbucks - SM City Davao,Product Quality,"Good drinks, good service.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Purge Coffee Roaster,Product Quality,Coffee is great!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks - SM City Davao,Product Quality,Great coffee!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks - Matina IT Park,Customer Service,Friendly staff and inclose proximity to schools and BPOs too.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Kafih - Davao,Facilities and Amenities,"Food is great, fast ang wifi and valid for four hours each voucher pagyud.",POSITIVE,0,2,0,0,0,0,0,2,0,2,0
+Sipscape Cafe,Facilities and Amenities,"The vibes are on point, plus free WiFi pajud, so you can slay while sippin your favv kape.",POSITIVE,0,0,0,0,0,0,0,2,0,0,0
+Cafe Julieta,Product Quality,Maybe try their coffee and food next time.,NEUTRAL,1,1,2,0,0,1,2,0,2,0,0
+The Coffee Spot & Lounge,Customer Service,Food is really Good 10\10 but the staff looks like they are having holly week.,NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Purge Coffee Roaster,Product Quality,"I have yet to try their food, will def be coming back here!",POSITIVE,0,1,2,0,2,0,2,1,2,2,2
+Wild Zebra Coffee,Product Quality,I love how this Vietnamese Coffee reminded me of a perfect blend of coffee and milk.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Lara Mia Café & Bistro,Product Quality,The food is so good and the place is perfect for family gatherings.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks SM Davao Expansion Wing,Customer Service,The staff is so funny dancing,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+"Coffee & Peace - Davao, Philippines",Price and Value,"I love the ambiance of the entire shop, plus the products are absolutely incredible even for the budget meal only!",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+MANU Coffee,Product Quality,The best selection they have is matcha sea salt and matcha latte which crafted from classic matcha ceremonial variant.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+KISOM Atelier,Product Quality,Still the best matcha I've tried in Metro Davao!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Hid'n Coffee,Store Operations and Accessibility,This not so hidn spot serves good coffee and there's also an all-day breakfast in the same location.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Purge Coffee Roaster,Ambiance and Atmosphere,"Great coffee, good ambiance.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Daiko Coffee,Ambiance and Atmosphere,I love the ambiance of the coffee shop; it is very cozy.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+The Forum Cafe,Customer Service,The staff was very friendly and accommodating.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+JAS Caffeinated,Product Quality,I didn't regret anything.... Food was mouthwatering and customer service was excellent!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Purge Coffee Roaster,Product Quality,"Whether you want savory or sweet, they have food items and dishes that go well with their extensive coffee menu.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Kofi Gram Bangkal,Store Operations and Accessibility,"Though they only had one parking spot at the time, the place looked small on the outside but it was super comfy inside.",NEUTRAL,1,0,0,0,0,0,0,1,0,0,0
+Kanoffee Toril,Ambiance and Atmosphere,"We love the atmosphere here, sipping coffee and watching the majestic Mt.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Cafe Basilico,Product Quality,Food was really good!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Whisk Davao Matcha,Customer Service,The staff very accommodating and friendly esp ate angel.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks - SM Lanang,Product Quality,"Great Coffee, Wonderful Staff!",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Lot 38 Kape,Customer Service,The friendly and chatty Christopher was a delight while multitasking.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+The Matcha Tokyo - Azuela High Street,Product Quality,"If you are looking for a spacious and aesthetic spot to get your matcha fix, THE MATCHA TOKYO is definitely worth a visit.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Dunkin' - Abreeza Mall,Product Quality,"The food and coffee were exactly what you'd expect classic, comforting, and affordable.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks - SM City Davao,Ambiance and Atmosphere,Very chill place to stay.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+JAS Caffeinated,Product Quality,Legit and delicious coffee.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Evermore Cafe Davao,Ambiance and Atmosphere,"Went there around 8 PM, it wasn't too crowded, and the waiting time for the order was alright.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+The Limestone Brew,Product Quality,Java Frap and Cheese cake rocks!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Cafe Demitasse,Product Quality,Good food.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks - SM Lanang,Product Quality,Better coffee shops at the mall.,NEGATIVE,2,1,0,0,0,0,0,0,0,0,0
+Daleachious Cafe - Ecoland Branch,Facilities and Amenities,"Today, we were asked to move tables due to headcount, even though we always sit there and are willing to share the space with others.",NEGATIVE,2,0,2,1,2,2,2,2,2,2,2
+Blugré Coffee,Store Operations and Accessibility,"Supposed to be open 24 hours, but opened only at 12.15 pm",NEGATIVE,2,2,2,1,2,2,2,1,2,2,2
+Dunkin' Donuts,Customer Service,"There's still staff, you're not happy  relieved_face  anyways, we love Dunkin'  smiling_face_with_open_hands",NEGATIVE,2,2,0,2,2,2,2,2,2,2,2
+The Limestone Brew,Product Quality,They have good food and their coffee is superb!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Barok Cafe and Resto,Customer Service,The main complaints were delayed service and unprofessional staff.,NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Cafe Julieta,Customer Service,"Lovely staff, delicious food.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+STASH Coffee Co.,Product Quality,Good food.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Kofi Gram Bangkal,Product Quality,Coffee and Food are the best  hundred_points  I really like their beef quesadilla and carbonara and also the staff here because their service is nice so 10/10 huhu!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+ROOFTOP Café Bar,Ambiance and Atmosphere,Perfect place to chill.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Coffee Project Mintal,Facilities and Amenities,"It has a FREE wifi connection once you ordered, BUT it is limited, you CANNOT view YouTube & Spotify.",NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Paramount Coffee - Twin Palms,Product Quality,Though we understand that they do not allow outside food and we respect that.,NEUTRAL,1,1,2,2,2,2,2,1,2,2,2
+Cafe Demitasse,Customer Service,"They provide great food, wonderful set up, and the staff would gladly cater to your needs.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks - Abreeza Mall,Facilities and Amenities,"The commitment to cleanliness extends to the renovated space, with the bathroom maintaining its pristine condition.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Coffee Project Mintal,Facilities and Amenities,Not ideal for work or study.,NEGATIVE,2,1,2,1,2,2,2,2,2,2,2
+Green Coffee - Diversion,Product Quality,Some pastry are good but cakes are just average.,NEUTRAL,1,2,2,2,2,2,2,2,2,2,2
+WORK CO COWORKING MATINA BRANCH,Customer Service,Goods Kai naii duol.. their staff krezel is ok too  beaming_face_with_smiling_eyes .. wish they were open 24/7.. hehehe..,POSITIVE,0,2,2,0,2,2,2,2,2,2,0
+Evermore Cafe Davao,Product Quality,"it would be even better if they added more rice meals like chicken dishes or some pica-pica, since their food choices are currently limited aside from pastries.",NEGATIVE,2,2,2,1,2,2,2,2,2,2,2
+Steep Kohi,Product Quality,Best matcha in town  white_heart  I would definitely drink their matcha everyday.,POSITIVE,0,1,0,0,0,0,0,0,0,0,0
+Still Coffee House,Store Operations and Accessibility,They really open at 7am.,POSITIVE,0,1,0,0,2,2,0,1,2,0,0
+Paramount Coffee Crocodile Park Davao,Product Quality,The coffee lacked flavor and the cold brew ice cubes were excessively large.,NEGATIVE,2,1,2,2,2,2,2,2,2,2,2
+Starbucks,Facilities and Amenities,"Wifi not that fast anymore, maybe congested.",NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Cafe Julieta,Product Quality,Great food.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Curiore Cafe,Customer Service,"Great service, cozy atmosphere, and solid food.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+The Coffee Bar at GMall of Davao,Customer Service,"Very spacious and clean place you can see a big board just on the mane entrance door about wifi but no wifi , every time you go in this place is the same storie ... My tea was serve quickly but without tissue , no sugar and no spoon service is poor here, but the price is big If you want a good place with strong wifi and good service , i can recommand you coffe cat 300 m before gaisano",NEGATIVE,2,2,2,2,0,2,2,2,0,2,2
+Space-Arabica,Customer Service,very accommodating staff.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Dunkin' - Bago Aplaya,Product Quality,"Doughnut is good, coffee is really authentic and staff are approachable!",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Hid'n Coffee,Ambiance and Atmosphere,The price is so cheap and the location is just chill and easy to find.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+BRGR Alley Café,Customer Service,"The service was great, the waitresses were kind.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+The Crazy Bite Co. Sky Cafe,Customer Service,Very Welcoming and Friendly Staff,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Fourth Street Cafe,Ambiance and Atmosphere,The atmosphere is very nice.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+olo. Coffee And Concepts,Customer Service,The baristas were very accommodating and the price of the drinks were student friendly.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Fiend Coffee Club,Ambiance and Atmosphere,"Good drinks and ambiance, highly recommended!",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks,Product Quality,"If you play Sims 4, the building design looks similar to the coffee shops in this game.",NEUTRAL,1,1,2,1,0,1,2,1,2,1,2
+The Matcha Tokyo - SM Davao,Customer Service,"love the drinks, love the vibes, love the service!",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Whisk Davao Matcha,Product Quality,"The ambiance at Whisk Davao Matcha is incredible—it has such an authentic, serene vibe that makes you feel like you've stepped into a cozy …",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+T'Brews Cafe,Ambiance and Atmosphere,"It's a small, quaint coffee shop along Obrero, perfect if you just want a quiet place to relax.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Coffee Hub,Customer Service,"The staff was friendly and welcoming, and the service was excellent.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Euphoria Brew,Product Quality,"Very cozy place, toys are so awesome, smells so good, coffee is delicious I'm not a sweet tooth person so the bitter and sweet are perfectly matched...I highly recommend Euphoria Brew",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+The Matcha Tokyo - SM Davao,Product Quality,the coffee and matcha were so good !,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks,Customer Service,"As soon as you enter, you are greeted by friendly staff, and the service is very fast.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Humble Table,Product Quality,still the same taste since I first tried it.,NEUTRAL,1,1,0,0,0,1,2,0,2,0,0
+Habitat Coffee - Tulip Branch,Product Quality,Came from a very disappointing breakfast and we wanted to re-do the start of the day with great coffee.,POSITIVE,0,0,0,1,0,0,2,1,0,2,2
+Starbucks - SM Lanang,Product Quality,"We ordered coffee latte (hot and cold), cinnamon bun (heavenly god ) and a glacéd donut.",POSITIVE,0,0,0,0,0,0,0,1,0,0,0
+Cafe Gervacios - Pastry and Coffee in Davao City,Product Quality,"We also really liked the others (Dirty Chocolate Croissant, Mango Sticky Rice, chocolate concord cake, brownie croissant, lemon blueberry muffin) Definitely a must try location.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Dakong Balay,Product Quality,Nice place good food,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Slate Coffee + Deli,Product Quality,Their coffee tastes great as well although some of them may be an acquired taste.,POSITIVE,0,1,0,0,0,0,0,0,0,1,0
+PICKUP COFFEE - Davao Finance Center,Customer Service,"Please have your staff undergo a seminar, they are so rude.",NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Cafe Demitasse,Ambiance and Atmosphere,"Food is fine, ambiance is okay, price point is high considering the taste and the serving size.",NEUTRAL,1,0,0,0,0,0,0,0,0,0,0
+Coffee For Peace at One Oasis,Product Quality,"If you are looking for local authentic coffee for your home, this is the place to buy it.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Cafe Demitasse,Product Quality,Great place to get very delicious and real Filipino food!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Whisk Davao Matcha,Product Quality,"The cozy, modern ambiance pairs perfectly with their well-balanced matcha and top-tier coffee made with high-quality ingredients.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Aloha Coffee Bar,Customer Service,I was greeted by the staff and ordered the Long Black (hot) and a Revel Bar.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+ZeusX Esports and Cafe,Product Quality,"Crowded most of the time, wifi is generally good, food and beverages are well made and reasonably priced.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Lara Mia Café & Bistro,Product Quality,"Perfect place for those who love sweets like cake.. the food on their menu is also delicious.. try it, 90% out of 100 is the percentage I can give for my experience at this place.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+HYGGE COFFEE 2,Customer Service,"The vibes are super chill, and the staff is really nice and easy to chat with.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Indahouse Cafe,Facilities and Amenities,"I won't get bored every day, everything is delicious, the place is beautiful, and the owner's daughter is also very hands-on with her work..keep it up!!",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+121 cafe,Price and Value,Sure gyud nga high quality and wa gi tipid ilang ingredients.,POSITIVE,0,2,2,2,2,2,2,2,2,2,2
+Kofi Gram Bangkal,Ambiance and Atmosphere,"Aside from the warming aesthetical design, a relaxing background music was also played.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks - SM City Davao,Product Quality,Cozy place to drink your coffee!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Fourth Street Cafe,Facilities and Amenities,No tables.,NEGATIVE,2,0,2,1,2,2,0,2,2,2,2
+Daleachious Cafe - Ecoland Branch,Facilities and Amenities,"Good food, good wifi, working space for some but leisure for others",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Dear Joe Frontera,Ambiance and Atmosphere,"But for occasional visits, it's definitely a place to chill and hangout.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Karlo's Gourmet & Coffee,Product Quality,Good coffee,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Coffee By The Way,Product Quality,loudly_crying_face  It literally tasted like coffee.,NEGATIVE,2,2,2,1,2,2,2,2,2,2,2
+JH Garden Cafe and Restaurant Matina,Ambiance and Atmosphere,"This charming bistro offers a serene escape with its beautiful garden-themed ambiance and warm, inviting atmosphere.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+JH Garden Cafe and Restaurant Matina,Customer Service,Business owner needs to do housekeeping of restaurant debris/construction matetials in service and parking areas.,NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Green Coffee - Marfori,Product Quality,Making coffee takes sooo much time and baristas are kinda rude.,NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Whisk Davao Matcha,Ambiance and Atmosphere,Love the ambiance and their staff here.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Whisk Davao Matcha,Product Quality,"I ordered Iced Matcha Latte 1000/10  star  Mr. Aaron help me to decide which matcha fits to my taste and I prefer semi sweet not so sweet but still taste the matcha, very accommodating!",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+8me sweet cakes and coffe shop,Product Quality,Drinks are even better.,POSITIVE,0,1,0,1,2,2,2,1,2,0,0
+The Limestone Brew,Customer Service,Great service from the staff and a very comfortable place to relax!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+BRGR Alley Café,Ambiance and Atmosphere,I love the food and ambiance.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Purge Coffee Roaster,Product Quality,"Cheers, purge coffee!",POSITIVE,0,2,0,0,0,0,0,2,2,0,0
+Kapeweñoz V. Mapa,Product Quality,Im a coffee lover here and tries different shops and this is the shop where me and my wife will definitely buy if we pass by.,POSITIVE,0,1,0,0,0,0,0,0,0,0,0
+Espresso Lab Cafe Davao,Product Quality,It's one of the best specialty coffee in Davao for me.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Café Prelaya by The Joaquins’ Cheesecakes,Product Quality,"Food, Drinks, Ambiance  check_mark_button  hundred_points",POSITIVE,0,2,0,0,0,0,0,0,0,0,2
+Paramount Coffee Crocodile Park Davao,Product Quality,Great spot for drinks and some food.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+The Coffee Bar at GMall of Davao,Product Quality,Food is good.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Daleachious Cafe - Buhangin Branch,Store Operations and Accessibility,4 star overall bc 24/7 and accessible,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Matcha Ureshi Bar,Product Quality,matcha also tastes good.,POSITIVE,0,1,0,0,0,0,0,0,0,0,0
+Barok Cafe & Resto,Price and Value,the food and drinks are great but expensive.,NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Mandatory Matcha Bar,Facilities and Amenities,Small interior space but I absolutely love the intimate atmosphere!,NEUTRAL,1,0,0,0,0,0,0,0,0,0,0
+Kofi Gram Bangkal,Product Quality,Best cinnamon coffee so far,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Purge Coffee Roaster,Product Quality,Great place for coffee!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Café Prelaya by The Joaquins’ Cheesecakes,Product Quality,The drinks are not bad either.,NEUTRAL,1,1,2,1,2,2,2,2,2,1,0
+Beholden Coffee Experience - CM Recto,Ambiance and Atmosphere,"The exceptional service, charming ambiance, and delicious menu make it a place that leaves a lasting impression.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Fika Cafe - Lapu-Lapu,Product Quality,"Overall, the food is good, but I hope these areas, especially staff behavior, table maintenance, and payment flexibility can be improved to enhance the customer experience.",POSITIVE,0,0,0,0,0,0,2,0,0,1,0
+Foliage Café,Customer Service,Barista uses the coffee machine well.,POSITIVE,0,0,0,0,0,0,0,1,0,0,0
+WKND 1970,Ambiance and Atmosphere,"The ambiance is best after 4pm especially this summer, though they are open between 10am to 10pm Monday to Saturday; & 2pm to 10pm on Sundays.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Cafe Demitasse,Customer Service,"Staff friendly drinks order very fast, food very good.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+T'Brews Cafe,Product Quality,Both the Matcha Latte and Sea Salt Latte are a solid 10/10 for me.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Whisk Davao Matcha,Customer Service,Great customer service.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+PICKUP COFFEE - Davao Finance Center,Product Quality,"Hot latte upsize then the serving is small compared to other branches that I always buy from, then the hot drink is not hot.",NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Cafe Basilico,Product Quality,Their take on the aglio olio is unique for my taste but rather good while the bolognese is on the italian type base sauce.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Repeat Coffee,Product Quality,thumbs_up  Try their Sunburst Coffee for a unique and refreshing coffee experience!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Cafe Demitasse,Product Quality,"What I do like, however, is the nostalgic touch of serving coffee with classic biscuit bites topped with dry icing, which brings back those 90s vibes.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Coffeefolks Cafe,Ambiance and Atmosphere,"The atmosphere was inviting, the staff were friendly and attentive, and the service was superb.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+The Crazy Bite Co. Sky Cafe,Ambiance and Atmosphere,Nice vibe.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Cafe Demitasse,Facilities and Amenities,Very limited parking space though.,NEGATIVE,2,0,2,1,2,2,2,2,2,2,2
+Dakong Balay,Store Operations and Accessibility,"Playground, parking space, open-air seating and a tent for functions and don't forget the enclosed dining inside the house itself.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Karlo's Gourmet & Coffee,Store Operations and Accessibility,"The location of the resto at Jack Ridge was good, offering a nice view of Davao City.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Annipie,Product Quality,"Food was just okay, nothing to be raved about.",NEUTRAL,1,0,0,0,0,0,0,0,0,1,0
+Cafe Demitasse,Product Quality,"Considering they typically have 4 to 5 people behind the main counter - it's unacceptable Food orders need to be chased up at times and when approaching the counter to pay for a meal, everyone seems to be headdown doing something more important than looking for customers",NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Fika Cafe - Lapu-Lapu,Store Operations and Accessibility,Parking space is big and the place itself is big and doesnt get too crowded.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+T'Brews Cafe,Product Quality,"Excellent customer service plus super yummy foodies, the best place to have coffee  beating_heart  thumbs_up  smiling_face_with_hearts",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+The Matcha Tokyo - Azuela High Street,Product Quality,the matcha is so delicious and the place is so cozy!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Cafe Gervacios - Pastry and Coffee in Davao City,Store Operations and Accessibility,"Spacious parking, okay food, and great ambience.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Espresso Lab Cafe Davao,Facilities and Amenities,Awesome space for great coffee and food!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Whisk Davao Matcha,Customer Service,but i wanted a glass cup instead of a paper cup to be eco-friendly.,NEUTRAL,1,2,2,1,2,2,2,1,2,0,2
+Purge Coffee Roaster,Product Quality,They give excellent food recommendations.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+The Coffee Bar at GMall of Davao,Facilities and Amenities,have individual spots or tables if you are alone and want to study.,POSITIVE,0,0,2,1,2,2,2,2,2,1,0
+BRGR Alley Café,Customer Service,"The staff is so friendly, warm and courteous, and the food is also really good!",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+KAPEMORE Roastery and Cafe,Product Quality,The matcha cookie was everything I hoped it would be; soft and flavorful and not too sweet.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Floury Cafe,Price and Value,"But the food is very bad for the price, you can go elsewhere if you want good food...",NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Barok Cafe and Resto,Customer Service,Very bad service.,NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Cafe Demitasse,Ambiance and Atmosphere,The restaurant's atmosphere is nice and they have very accommodating servers.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Fourth Street Cafe,Customer Service,"Narrow street, clean place, affordable rates and quick service.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+KISOM Atelier,Customer Service,Tried & Rated: • Cafe Latte (₱160) — 8.5/10 • Pistachio Matcha Isom (₱280) — 8/10 • Biscoff Cookie (₱120) — 8/10 • Kisom Matcha II (₱260) — 9/10  star  Note: Would be glad if the staff were more welcoming.,NEGATIVE,2,0,0,0,0,0,0,0,0,0,0
+AtCurbside,Customer Service,"the barista then told me ""one line lang po sir"".",NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Lately Coffee,Ambiance and Atmosphere,"Behind it is a staircase leading to a beautifully designed space with warm lighting, minimalist décor, and a charming speakeasy vibe.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+"PICKUP COFFEE - Plaza de Bole, Torres St.",Product Quality,"This Pickup Coffee, like the others, was good.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks,Store Operations and Accessibility,It has a very accessible location and situated in the very business areas and food hubs.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Wan Cha,Product Quality,Good food.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Green Coffee - Marfori,Customer Service,"Coffee-3 Place-3 (don't come during lunchtime, it's so hot) Staff-3 Food- no available ice smiling_face_with_tear  Restroom- 1 (you'll go downstairs and it's like a dungeon, powered by the smell of the cockroaches.",NEUTRAL,1,0,2,0,0,0,0,1,0,1,0
+Beholden Coffee Experience - CM Recto,Product Quality,"I love their coffee, and ambiance.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Craft Coffee & Roastery,Product Quality,Coffee was ok lang.,NEUTRAL,1,2,0,0,0,0,2,2,2,0,0
+Fika Cafe - Lapu-Lapu,Product Quality,"Great ambiance, even better coffee.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks Damosa IT Park Drive-Thru,Ambiance and Atmosphere,"It is spacious, a lot of seats and tables, perfect to chill in a busy day.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Mori & Mill,Store Operations and Accessibility,atmosphere: parking is awful.,NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Mori & Mill,Product Quality,The matcha had a strange blue layer on top that had already hardened when it was served.,NEGATIVE,2,2,2,2,2,2,2,1,2,2,2
+Steep Kohi,Product Quality,Steep Kohi is one of my go-to place whenever I need to get my Matcha and Caffeine fix through out the week.,POSITIVE,0,1,0,0,0,0,0,0,0,1,0
+The Coffee Bar at GMall of Davao,Product Quality,"The food is appealing, well-prepped for a presentable look.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Green Coffee - Marfori,Product Quality,Mas mukha ciang library kaysa coffee shop,NEUTRAL,1,2,2,2,2,2,2,2,2,2,2
+Cafe Demitasse,Product Quality,"Their food is really worth the price, I mean it's beyond that.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+"Miss Bridgette,",Customer Service,"Best service, pasta is quite salty, but overall best foods",POSITIVE,0,0,0,0,0,0,0,0,0,1,0
+olo. Coffee And Concepts,Product Quality,"We went to this coffee shop as a group of four and ordered two drinks, but the cashier told us we weren't allowed to dine in unless everyone ordered something.",POSITIVE,0,1,2,1,2,1,2,1,0,2,2
+Starbucks - SM City Davao,Customer Service,it was good and also the staff is approachable i've been getting my coffee here for a years but the taste is still the same i like it!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Kapeweñoz V. Mapa,Product Quality,The coffee was too sweet for my liking.,NEGATIVE,2,1,2,2,2,2,2,2,2,2,2
+Café Joa,Facilities and Amenities,"I was hoping for a quiet environment to relax and get some work done, but it felt more like I'm in a public place with staff chatting most of the time at the front.",NEGATIVE,2,1,2,1,2,2,2,1,2,1,2
+The Coffee Bar at GMall of Davao,Product Quality,"Excellent Food, Cozy ambiance, Great service!",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Lara Mia Café & Bistro,Facilities and Amenities,Space inside is a bit small but there is enough room for everyone.,NEUTRAL,1,0,0,0,0,0,0,1,0,0,0
+ROOFTOP Café Bar,Product Quality,loudly_crying_face  Medyo ma init na din since late na nga kami pumunta.,NEUTRAL,1,2,2,2,2,2,2,2,2,2,2
+The Coffee Bar at GMall of Davao,Ambiance and Atmosphere,The food and atmosphere is of great quality.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Midnights Cafe,Ambiance and Atmosphere,"Crowded most of the time, place is aesthetically pleasing, food and beverages are on the pricey side.",NEUTRAL,1,0,0,0,0,0,0,0,0,0,0
+Seattle's Best Coffee,Ambiance and Atmosphere,The food is excellent for the price and the ambiance is a huge plus.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Haron's Cafe,Customer Service,The service is horrible.,NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Barok Cafe and Resto,Customer Service,"There's also the staff na very unwelcoming (except yung isang kuya na very friendly), the cashier was even paying more attention sa cellphone nya than assisting and getting our orders.",NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Haron's Cafe,Facilities and Amenities,I can't recommend this place kase nag papabayad na sila if mag chacharge ka ng phone or laptop even if your order is reasonable.,NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+PICKUP COFFEE - Gaisano Mall Toril,Ambiance and Atmosphere,Nice ambiance Great  smiling_face_with_smiling_eyes  coffee,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Whisk Davao Matcha,Customer Service,The service it also good and student friendly.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+KAMPO,Product Quality,Very Aesthetic Coffee Spot and the Coffee is so good ~,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Coffee For Peace at One Oasis,Product Quality,"Not aromatic, but I support local coffee growers.",NEGATIVE,2,1,0,0,0,0,0,0,0,0,0
+Koffiepauze,Ambiance and Atmosphere,I really love the ambiance.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+The Bloom Coffee & Start-Up Space,Store Operations and Accessibility,Small parking place loudly_crying_face,NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Inherent Coffee,Product Quality,"I'm paying for it, so I don't see the issue with how I want my coffee.",NEUTRAL,1,1,2,1,2,2,2,2,2,2,2
+Fiend Coffee Club,Customer Service,"Matcha is good, but bad customer service.",NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Black Scoop Cafe Matina,Product Quality,Good food and ambiance.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Purge Coffee Roaster,Product Quality,"Their baristas are very knowledgeable about their craft, but also knows how to give a personal touch to your coffee.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Wood and Coffee Davao,Ambiance and Atmosphere,Their ambiance and decor is on point.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks,Product Quality,I like the mango strawberry cheese cake,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Cafe Julieta,Price and Value,"This looked like an upscale restaurant, the food is not cheap, so why in the world would they allow that to happen?",NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Starbucks SM Davao Expansion Wing,Product Quality,Ordered Southern Mac and Cheese via FoodPanda and received overly microwaved food.,NEGATIVE,2,1,2,1,2,2,2,0,0,2,2
+Starbucks - SM Lanang,Product Quality,Waiting for almost an hour now for a small latte and a slice of cake.,NEGATIVE,2,1,0,1,2,1,2,1,2,0,0
+olo. Coffee And Concepts,Product Quality,No wonder their drinks are always sold out.,POSITIVE,0,2,2,2,2,2,2,2,2,2,2
+BRGR Alley Café,Customer Service,"Nice location, friendly staff, great food.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+ROOFTOP Café Bar,Product Quality,The food and the drinks are great too.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Sipscape Cafe,Ambiance and Atmosphere,Sipscape is a great place to go whenever you need a place to study or just to chill and hangout with your friends.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Coffee By The Way,Price and Value,"The Pork Chop was not really bad, but also not sooo special for the price.",NEUTRAL,1,2,0,1,0,2,2,2,2,2,0
+Barok Cafe & Resto,Store Operations and Accessibility,"The restroom area lacked privacy, as it was open and had no doors, and it did not appear to be sanitized.",NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Whisk It Good Matcha,Ambiance and Atmosphere,Delicious food; accommodating staffs; and the ambiance is homey.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+The Secret Garden Cafe,Customer Service,Staff are very nice.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+PICKUP COFFEE - Davao Finance Center,Product Quality,"My partner ordered White Mocha Latte 1/10 same problem :(( so disappointed, even the tables were not cleaned even though there was a lot of trash from previous customers.",NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Glasshouse Coffee,Product Quality,My favorite is their cookies combined with my affogato/latte.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Daleachious Cafe - Ecoland Branch,Product Quality,"I look forward to coming back when I don't have to spend 515php for food and drinks that leave me feeling like I just wasted my time, money and stomach space.",NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Fourth Street Cafe,Ambiance and Atmosphere,"Aesthetic place for IG photos, no AC though so it can get humid.",NEUTRAL,1,0,0,0,0,0,0,0,0,0,2
+Espresso Lab Cafe Davao,Product Quality,My friend brought me to their most favorite coffee shop in J.P Laurel Ave!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Seattle's Best Coffee,Customer Service,"The service wasn't that great either, no service water, and the self-service water area had 1 pitcher and like 4 cups (not sure if they were clean or not) and it tasted like tap.",NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+The Beehive Cafe Davao,Product Quality,"We came in here without any expectations because we just wanted to eat something, but the food was soooo good.",POSITIVE,0,0,0,0,0,0,0,0,0,1,0
+Space-Arabica,Product Quality,"If you are looking for a coffee shop na 24 hrs at affordable, you must visit this place!",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Solace - Coffee Club,Customer Service,"The atmosphere is cozy and welcoming, and the staff are friendly, attentive, and provide excellent service.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+HYGGE COFFEE 2,Ambiance and Atmosphere,"affordable, nice staff and good atmosphere!",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks,Facilities and Amenities, check_box_with_check  nice place  check_box_with_check  good staffs  check_box_with_check  wifi (only FreeGo Wifi tho.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Coffeecat,Product Quality,"Even before the pandemic my friends & I loved going to Coffee Cat, ordering coffee and sweets.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Green Coffee - Marfori,Product Quality,Coffee is exceptional.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+AtCurbside,Price and Value,The price are reasonable.,POSITIVE,0,2,0,1,2,2,0,2,2,0,0
+Karlo's Gourmet & Coffee,Store Operations and Accessibility,It was refreshing to have a snack here especially after hours of walking under the sun.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Espresso Lab Cafe Davao,Customer Service,The ambience is chill and the crew are approachable.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Lara Mia Café & Bistro,Product Quality,thumbs_down  thumbs_down  thumbs_down  I can say the taste is ok I can taste the red wine.,NEGATIVE,2,1,0,0,0,1,0,1,2,0,0
+Lara Mia Café & Bistro,Price and Value,You don't need to look for expensive places to find a fancy meal.,POSITIVE,0,0,0,1,2,2,0,1,2,0,0
+Annipie,Product Quality,One of the places we frequent and eventually became our preferred coffee and bake shop.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks - Matina IT Park,Store Operations and Accessibility,"It says here they open at 7am but when we went there, they actually open at 7:30.",NEGATIVE,2,2,2,1,2,2,2,2,2,2,2
+Cafe Julieta,Product Quality,"I have been here twice before, the crew were smiling and were ready to serve, the food was exquisite and was the type where you would come back for more.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Seattle's Best Coffee,Product Quality,"Worst part is the coffee is so sweet, it's like sugar.",NEGATIVE,2,2,2,1,2,2,2,2,2,2,2
+Cafe Demitasse,Product Quality,"good food, nice ambiance.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+HYGGE COFFEE 2,Customer Service,"There were only two staff members at the counter, and one of them was handling both hot and iced drinks, so our orders took a while—understandable since the café was nearly full.",NEUTRAL,1,2,2,2,2,2,2,2,2,2,2
+Inherent Coffee,Customer Service,Accommodating staff and owner.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+STASH Coffee Co.,Product Quality,"Too bad, they don't have any food offerings when I visit since it was still after NY.",NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+The Bloom Coffee & Start-Up Space,Product Quality,Their food and drinks are so good drooling_face  smiling_face_with_heart-eyes  .,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Dakong Balay,Price and Value,"The best part is, it is higly affordable.",POSITIVE,0,2,0,2,2,2,0,2,2,0,0
+HYGGE COFFEE 2,Product Quality,"Overall, if you want to have some coffee, chill/study/work, this is a comfortable place to go.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Green Coffee - Diversion,Product Quality,"Nice Ambience to stay and sip for a coffee while meeting some colleagues , the parking's are very accessible.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Kafih - Davao,Product Quality,"Their coffee is consistently good, fast wifi and the atmosphere is cozy.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks - Matina IT Park,Customer Service,Great customer service.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks - SM City Davao,Product Quality,Good coffee and breads,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Kafih - Davao,Facilities and Amenities,Their wifi is also strong if you ever work here.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+STASH Coffee Co.,Product Quality,The coffee and food were great.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Blugré Coffee,Ambiance and Atmosphere,Delicious coffee on the balcony with live music  zany_face  hot_beverage  smiling_face_with_sunglasses  …,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Daleachious Cafe - Buhangin Branch,Customer Service,Accommodating.,POSITIVE,0,2,2,2,2,2,2,2,2,2,2
+Cafe Gervacios - Pastry and Coffee in Davao City,Ambiance and Atmosphere,Plus its a chill place.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Kove,Ambiance and Atmosphere,"Music is cool, all windows and mirrors needs urgent cleaning.",NEUTRAL,1,0,2,2,2,2,2,2,2,2,2
+Habitat Coffee - Tulip Branch,Ambiance and Atmosphere,One thing I really appreciated was how conscious they are about maintaining a pleasant atmosphere.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Barok Cafe and Resto,Price and Value,This is not for budgetarians because their foods and drinks are expensive here.,NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Haron's Cafe,Product Quality,"Good food, nice clean place, large servings, excellent",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Coffee Project Mintal,Product Quality,Will update this review once I try more of their food.,NEUTRAL,1,1,2,1,2,0,2,1,2,1,0
+Starbucks,Facilities and Amenities,"You don't have to fight for a seat near the wall or worry about your battery running out in the middle of work, which is something I appreciate.",POSITIVE,0,1,0,1,2,2,2,2,2,1,2
+MANU Coffee,Product Quality,"Food portions are generous (their clubhouse sandwich is sulit), and I appreciate the small details like plenty of power sockets and dedicated parking.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Coffeecat,Facilities and Amenities,Nways charging outlet is limited.,NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+LASA DAVAO,Ambiance and Atmosphere,"With a diverse menu, creative craft brews, and a cozy atmosphere, it offers a unique dining experience.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Beyond Beans & Co,Price and Value,Sulit ang drinks.,POSITIVE,0,2,2,2,2,2,2,2,2,2,2
+Whisk Davao Matcha,Product Quality,"We enjoyed it much here; cozy, delicious drinks and great service.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Twelve Coffee Davao - Ecoland,Product Quality,"Very nice coffee, cookies and atmosphere.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Coffeefolks Cafe,Store Operations and Accessibility,Parking was a minor setback though.,NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Repeat Coffee,Customer Service,Staff were friendly and courteous.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+ROOFTOP Café Bar,Customer Service,"I really liked the vibe when I went upstairs—despite the late hour, the staff were still accommodating and even suggested some great food and drinks.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Solace - Coffee Club,Customer Service,"I asked the staff if they had a physical menu and she said none, so I asked if there's another way for me to view the menu and she just shrugged.",NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Coffee Hub,Facilities and Amenities,"I also appreciate that every table has a socket for charging, very convenient!",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Daleachious Cafe - Ecoland Branch,Facilities and Amenities,Good parking space sizes.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks - SM City Davao,Customer Service,The crew was cheerful and attentive to customized orders.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+The Secret Garden Cafe,Facilities and Amenities,:) I'm not sure though if the space can be improved.,NEGATIVE,2,2,2,1,2,2,2,2,2,2,2
+Thirty Third Café,Ambiance and Atmosphere,I don't know if it's because the customers base changed but it's just too noisy now (+ the loud music/bass).,NEGATIVE,2,0,2,0,2,2,2,2,2,2,2
+Purge Coffee Roaster,Product Quality,The coffee overpowered the matcha.,NEGATIVE,2,1,2,0,0,2,0,1,2,0,0
+KAMPO,Ambiance and Atmosphere,Amazing chill out easy atmosphere.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks,Store Operations and Accessibility,Open 24hrs but noisy due to the crowd,POSITIVE,0,2,2,2,2,2,2,2,2,2,2
+Paramount Coffee - Twin Palms,Facilities and Amenities,"Unavoidably along the road right beside Twin Palms Residences, your eyes will revert to the two floors of space and sufficient parking lot.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Cafe Demitasse,Product Quality,Anyway back to Cafe Demitasse....it is obvious to me that the Chief (s) have PASSION about food.,POSITIVE,0,1,0,0,0,0,0,0,0,0,0
+Cafe Tavera,Product Quality,Great food and staff.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Cafe Demitasse,Facilities and Amenities,Wifi is also good enough.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Coffeepaste Davao,Product Quality,love the matcha and the Spanish latte!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Annipie @ The Farm,Product Quality,"Bad road condition, food is ok but all single serve only, no service water you have to pay for everything.",NEUTRAL,1,2,2,2,2,2,2,2,2,2,2
+Annipie,Customer Service,"On the positive side, the staff were helpful, friendly and courteous and the place was very clean.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+The Coffee Bar at GMall of Davao,Product Quality,good food,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Urban Grind,Product Quality,Their coffee is so delicious.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+The Matcha Tokyo - SM Davao,Customer Service,"very kind and accommodating staff, thank you for making our experience very nice!",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+PICKUP COFFEE - Davao Finance Center,Product Quality,Affordable coffee,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Vanitea Cafe,Store Operations and Accessibility,"Real estate is a bit small and feels cramped, but there is a second floor open air area.",NEUTRAL,1,0,0,0,0,0,0,2,2,0,0
+Whisk It Good Matcha,Product Quality,Very good matcha and very good service.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Apo Cafe,Customer Service,Thank you to all the staff.,POSITIVE,0,0,0,0,2,0,0,0,2,0,0
+Solace - Coffee Club,Customer Service,The crew was very welcoming and the service was fast.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Kapeweñoz V. Mapa,Product Quality,THE BEST COFFEE SHOP IN DAVAO CITY!!!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Starbucks - Matina IT Park,Customer Service,dizzy  good packaging  dizzy  Eco-friendly Materials  dizzy  Speedy delivery!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Dear Joe Frontera,Store Operations and Accessibility,Parking slots at the sides.,NEUTRAL,1,0,2,1,2,2,0,2,2,2,0
+AtCurbside,Product Quality,Best iced coffee in the city with their Spanish cold brew.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+MANU Coffee,Product Quality,Loved their signature MANU and Coco oat latte.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Black Scoop Cafe Matina,Facilities and Amenities,They have free wifi but they only have one power outlet (as per their staffs) available if you want to charge your phone batteries (and you can't bring extensions for safety purposes).,NEGATIVE,2,2,2,2,2,2,2,2,2,2,2
+Just Coffee & Sip,Product Quality,"If you're looking for affordable rice meals and good coffee or matcha, here's one neighbourhood cafe you'd like to try.",POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Aloha Kakou Neighborhood Cafe,Ambiance and Atmosphere,Aloha Kakou has such a nice comfortable vibe.,POSITIVE,0,0,0,0,0,0,0,0,0,0,0
+Cafe Demitasse,Store Operations and Accessibility,Parking is difficult but the cakes are wonderful.,NEGATIVE,2,0,0,0,0,0,0,0,0,0,0
+olo. Coffee And Concepts,Product Quality,Coffee the best!,POSITIVE,0,0,0,0,0,0,0,0,0,0,0

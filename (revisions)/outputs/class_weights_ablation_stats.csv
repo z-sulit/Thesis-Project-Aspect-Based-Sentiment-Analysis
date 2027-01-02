@@ -1,0 +1,8 @@
+Test_Type,Metric_or_Comparison,Delta_or_b_c,Statistic,p_value,Significant_0.05
+Paired t-test (5 Seeds),Weighted - Unweighted (Test_Accuracy),-0.0180,-1.8882,1.3202e-01,No
+Paired t-test (5 Seeds),Weighted - Unweighted (Test_Macro_F1),+0.0622,10.0648,5.4813e-04,Yes
+Paired t-test (5 Seeds),Weighted - Unweighted (F1_POS),-0.0072,-1.1701,3.0693e-01,No
+Paired t-test (5 Seeds),Weighted - Unweighted (F1_NEU),+0.2164,10.7222,4.2878e-04,Yes
+Paired t-test (5 Seeds),Weighted - Unweighted (F1_NEG),-0.0227,-1.398,2.3466e-01,No
+McNemar (N=400),Weighted Ensemble vs. Unweighted Ensemble,"b=6, c=11",1.4706,2.2525e-01,No
+McNemar (N=400),Weighted Seed 42 vs. Unweighted Seed 42,"b=11, c=32",10.2558,1.3625e-03,Yes
