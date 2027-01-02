@@ -1,0 +1,9 @@
+Target Aspect,Support (True),Predicted (Dict),TP,FP,FN,Precision,Recall,F1-Score
+Product Quality,137,124,117,7,20,0.9435,0.854,0.8966
+Customer Service,81,69,66,3,15,0.9565,0.8148,0.88
+Ambiance and Atmosphere,79,41,41,0,38,1.0,0.519,0.6833
+Facilities and Amenities,47,26,23,3,24,0.8846,0.4894,0.6301
+Price and Value,23,12,12,0,11,1.0,0.5217,0.6857
+Store Operations and Accessibility,32,20,18,2,14,0.9,0.5625,0.6923
+Micro Average,399,292,277,15,122,0.9486,0.6942,0.8017
+Macro Average,399,292,277,15,122,0.9474,0.6269,0.7447
